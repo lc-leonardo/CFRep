@@ -1,5 +1,7 @@
 # CFRep
 
+**Dataset updates:** Future updates will be released in the [new CFRep](https://github.com/fanlimua/CFRep.git) repository. Please visit the new repository for the latest dataset and annotations.
+
 ## Introduction to the dataset
 CFRep is an open-access video dataset designed for rep-based exercise validation for functional fitness settings. The dataset attempts to alleviate the limited quantity of free access, carefully labeled data for movement evaluation quality and repetition accuracy inside functional fitness scenarios.
 
